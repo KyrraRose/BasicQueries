@@ -97,14 +97,14 @@ SELECT DISTINCT Title FROM employees;
 		Inside Sales Coordinator
 */
 
--- 14. What employees have a salary that is between $200 and $2500?
+-- 14. What employees have a salary that is between $2000 and $2500?
 SELECT 
 FirstName,
 LastName,
 Title,
 Salary 
 FROM employees 
-WHERE Salary > 2000 AND Salary < 2500;
+WHERE Salary BETWEEN 2000 AND 2500;
 /*
 	Andrew	Fuller,	Vice President, Sales,	2254.49
 	Michael	Suyama,	Sales Representative,	2004.07
